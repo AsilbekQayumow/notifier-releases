@@ -1,0 +1,21 @@
+{
+ "versionCode": 2,
+ "versionName": "1.0.1",
+ "notes": [
+  "Hamma ilovalarni bitta tugma bilan yashirish",
+  "Umumiy guruh qatori panelda qolmaydi"
+ ],
+ "apk": {
+  "name": "notifier-1.0.1.apk",
+  "size": 3663701,
+  "sha256": "3b465b4a6b8cf4561030c4d24898de1c4f3900b66ba677396477be38e9d7dc11"
+ },
+ "patches": [
+  {
+   "from": "d8f934d8fc86a83148a450a7e2cca5783dcc3bc103d935218e8e3f093ea071be",
+   "name": "farq-d8f934d8fc-2.bin",
+   "size": 350535,
+   "sha256": "f0514c890b35475968603ccfc35c9b61be643a17b663910c76faa6a1cffd1048"
+  }
+ ]
+}

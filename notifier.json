@@ -1,56 +1,62 @@
 {
- "versionCode": 6,
- "versionName": "1.2.0",
+ "versionCode": 7,
+ "versionName": "2.0.0",
  "notes": [
-  "Yangi tillar: o‘zbekcha (lotin va kirill), ruscha, inglizcha",
-  "Tilni Men sahifasidan tanlang",
-  "Not’ga ruscha va inglizcha savol berish mumkin"
+  "Not 2.0: xabar ma’nosini tushunadigan kuchli til modeli, telefonda va internetsiz ishlaydi",
+  "Yoqish: Not sahifasi → Kuchli model → yuklash (2,5 GB, bir marta, Wi-Fi orqali)",
+  "Model yuklanmasa ham javoblar yaxshilandi: o‘zbekcha suhbat namunalari qo‘shildi"
  ],
  "notes_ru": [
-  "Новые языки: узбекский (латиница и кириллица), русский, английский",
-  "Язык выбирается на странице «Я»",
-  "Not понимает вопросы на русском и английском"
+  "Not 2.0: сильная языковая модель понимает смысл сообщений и работает на телефоне без интернета",
+  "Включить: страница Not → сильная модель → загрузить (2,5 ГБ, один раз, по Wi-Fi)",
+  "Ответы стали лучше и без модели: добавлены примеры узбекских диалогов"
  ],
  "notes_en": [
-  "New languages: Uzbek (Latin and Cyrillic), Russian, English",
-  "Choose the language on the Me page",
-  "Ask Not questions in Russian and English"
+  "Not 2.0: a strong language model that understands messages, running on the phone without internet",
+  "Turn it on: Not page → Advanced model → download (2.5 GB, once, over Wi-Fi)",
+  "Better replies even without the model: added Uzbek conversation examples"
  ],
  "apk": {
-  "name": "notifier-1.2.0.apk",
-  "size": 4034376,
-  "sha256": "fed28c6e45a428103e6b2e746c3a1017c989de365b94df04f0a9fe2cfbd57a38"
+  "name": "notifier-2.0.0.apk",
+  "size": 14598630,
+  "sha256": "c38df64131c1f1040aea2f8e632dcdef636534e383e0f7620e7ad4546f500dbf"
  },
  "patches": [
   {
+   "from": "fed28c6e45a428103e6b2e746c3a1017c989de365b94df04f0a9fe2cfbd57a38",
+   "name": "farq-fed28c6e45-7.bin",
+   "size": 10541384,
+   "sha256": "b1fffe39e18504b65bd1ccd7a8bcf74ecc6a34dcb9d299fe91c45b4d04814f32"
+  },
+  {
    "from": "8a249e412a0ba46a9eae1a696c20eb7eff83add5b1884e5c1bde5d819935f8b1",
-   "name": "farq-8a249e412a-6.bin",
-   "size": 395508,
-   "sha256": "95ffae63627aeb662435705348bda11a2c9c844b339182bf79f63a08326d2742"
+   "name": "farq-8a249e412a-7.bin",
+   "size": 10557513,
+   "sha256": "e1784800886e3e198b1ef7a025df6431b3b49fe8618d2dfa51d31388aee1d00d"
   },
   {
    "from": "66fd1c313572bcce32e9b153bcc9956fb0ea6bd6e901d35147c2afa15ef89bf7",
-   "name": "farq-66fd1c3135-6.bin",
-   "size": 690846,
-   "sha256": "d48e88f1c56fda13c735f9f2aa920ace35a0c1e780e08499b86a164f8f85219a"
+   "name": "farq-66fd1c3135-7.bin",
+   "size": 10723708,
+   "sha256": "e31aecec51b6a6f6428165249b34413eeec55c0b1beb68a24aa3d5609961a5a8"
   },
   {
    "from": "300cac0741a92cf9a6171b4daa66b8c917b148267966491aaea2895451a51381",
-   "name": "farq-300cac0741-6.bin",
-   "size": 798406,
-   "sha256": "c207fa48ba4e5bd505e70e728dfdd3a5eac194e72493d6b49a4b7db1b6f67906"
+   "name": "farq-300cac0741-7.bin",
+   "size": 10824340,
+   "sha256": "5201ce907b9c0f416733f909aaa519ae8702d93425abc744d4602faa8daa2723"
   },
   {
    "from": "3b465b4a6b8cf4561030c4d24898de1c4f3900b66ba677396477be38e9d7dc11",
-   "name": "farq-3b465b4a6b-6.bin",
-   "size": 798538,
-   "sha256": "f56d2a23c20e9288c7c5f1cfcf020798fe209869b9190d2ca1a3f8a1256aca27"
+   "name": "farq-3b465b4a6b-7.bin",
+   "size": 10824459,
+   "sha256": "ff903cbff972dcd1a99670a49043cc544760cff852b7076b536ed5dc42a0ad94"
   },
   {
    "from": "d8f934d8fc86a83148a450a7e2cca5783dcc3bc103d935218e8e3f093ea071be",
-   "name": "farq-d8f934d8fc-6.bin",
-   "size": 805378,
-   "sha256": "6a43ee7e579bac026ff764f8ab0e023642e3e974a5b409f85470bc78a9272923"
+   "name": "farq-d8f934d8fc-7.bin",
+   "size": 10830635,
+   "sha256": "d3f89fdb391564a189c96d349bf579a1e36b9327d227d7ee72b79857db27cb82"
   }
  ]
 }

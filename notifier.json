@@ -1,62 +1,68 @@
 {
- "versionCode": 7,
- "versionName": "2.0.0",
+ "versionCode": 8,
+ "versionName": "2.0.1",
  "notes": [
-  "Not 2.0: xabar ma’nosini tushunadigan kuchli til modeli, telefonda va internetsiz ishlaydi",
-  "Yoqish: Not sahifasi → Kuchli model → yuklash (2,5 GB, bir marta, Wi-Fi orqali)",
-  "Model yuklanmasa ham javoblar yaxshilandi: o‘zbekcha suhbat namunalari qo‘shildi"
+  "Vidjetlar yangi xabarni eski holatda qolib ketmasdan ko‘rsatadi",
+  "Vidjetdagi tugma bosilganda natija darhol chiziladi",
+  "Xabar vaqti va rejim vidjetda o‘zi yangilanadi"
  ],
  "notes_ru": [
-  "Not 2.0: сильная языковая модель понимает смысл сообщений и работает на телефоне без интернета",
-  "Включить: страница Not → сильная модель → загрузить (2,5 ГБ, один раз, по Wi-Fi)",
-  "Ответы стали лучше и без модели: добавлены примеры узбекских диалогов"
+  "Виджеты показывают новые сообщения и больше не застревают на старых данных",
+  "Нажатие в виджете сразу видно",
+  "Время сообщений и режим в виджете обновляются сами"
  ],
  "notes_en": [
-  "Not 2.0: a strong language model that understands messages, running on the phone without internet",
-  "Turn it on: Not page → Advanced model → download (2.5 GB, once, over Wi-Fi)",
-  "Better replies even without the model: added Uzbek conversation examples"
+  "Widgets show new messages and no longer get stuck on old data",
+  "Taps in a widget show their result right away",
+  "Message times and the mode refresh by themselves"
  ],
  "apk": {
-  "name": "notifier-2.0.0.apk",
-  "size": 14598630,
-  "sha256": "c38df64131c1f1040aea2f8e632dcdef636534e383e0f7620e7ad4546f500dbf"
+  "name": "notifier-2.0.1.apk",
+  "size": 14589566,
+  "sha256": "c58331604a021e44158eeff5374732773a603712d62cc41c0fe47f397c2af87b"
  },
  "patches": [
   {
+   "from": "c38df64131c1f1040aea2f8e632dcdef636534e383e0f7620e7ad4546f500dbf",
+   "name": "farq-c38df64131-8.bin",
+   "size": 660764,
+   "sha256": "a979495f8c5141fa4dec4b33fb1f967ce73bc539f05411cbc8d831415b2df1f9"
+  },
+  {
    "from": "fed28c6e45a428103e6b2e746c3a1017c989de365b94df04f0a9fe2cfbd57a38",
-   "name": "farq-fed28c6e45-7.bin",
-   "size": 10541384,
-   "sha256": "b1fffe39e18504b65bd1ccd7a8bcf74ecc6a34dcb9d299fe91c45b4d04814f32"
+   "name": "farq-fed28c6e45-8.bin",
+   "size": 10549196,
+   "sha256": "0af4dc2a214b63579112a689e9dc513e4702290b4a3bdec249cd2b7e6add02ca"
   },
   {
    "from": "8a249e412a0ba46a9eae1a696c20eb7eff83add5b1884e5c1bde5d819935f8b1",
-   "name": "farq-8a249e412a-7.bin",
-   "size": 10557513,
-   "sha256": "e1784800886e3e198b1ef7a025df6431b3b49fe8618d2dfa51d31388aee1d00d"
+   "name": "farq-8a249e412a-8.bin",
+   "size": 10564792,
+   "sha256": "b2d6d67249b0254af66811beaa106bcf7e1e033a43f85c137ce2dd103b4ea8a9"
   },
   {
    "from": "66fd1c313572bcce32e9b153bcc9956fb0ea6bd6e901d35147c2afa15ef89bf7",
-   "name": "farq-66fd1c3135-7.bin",
-   "size": 10723708,
-   "sha256": "e31aecec51b6a6f6428165249b34413eeec55c0b1beb68a24aa3d5609961a5a8"
+   "name": "farq-66fd1c3135-8.bin",
+   "size": 10728043,
+   "sha256": "0829543e5cd21401d8a57071059dfc3f8b797409fb665700979f55db2959048f"
   },
   {
    "from": "300cac0741a92cf9a6171b4daa66b8c917b148267966491aaea2895451a51381",
-   "name": "farq-300cac0741-7.bin",
-   "size": 10824340,
-   "sha256": "5201ce907b9c0f416733f909aaa519ae8702d93425abc744d4602faa8daa2723"
+   "name": "farq-300cac0741-8.bin",
+   "size": 10829368,
+   "sha256": "66341066668d0acf9de0bd22f641499235dbd98a232589eb763d10db6cf8494f"
   },
   {
    "from": "3b465b4a6b8cf4561030c4d24898de1c4f3900b66ba677396477be38e9d7dc11",
-   "name": "farq-3b465b4a6b-7.bin",
-   "size": 10824459,
-   "sha256": "ff903cbff972dcd1a99670a49043cc544760cff852b7076b536ed5dc42a0ad94"
+   "name": "farq-3b465b4a6b-8.bin",
+   "size": 10829340,
+   "sha256": "359180cb63e1e50dea89381de98ae091dc9bb392e485812ce4e9a9a2220a55d3"
   },
   {
    "from": "d8f934d8fc86a83148a450a7e2cca5783dcc3bc103d935218e8e3f093ea071be",
-   "name": "farq-d8f934d8fc-7.bin",
-   "size": 10830635,
-   "sha256": "d3f89fdb391564a189c96d349bf579a1e36b9327d227d7ee72b79857db27cb82"
+   "name": "farq-d8f934d8fc-8.bin",
+   "size": 10834196,
+   "sha256": "750375d17faba039644189f5c1669b842e467feb6cec105b81ea7131bbaadccd"
   }
  ]
 }

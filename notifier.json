@@ -1,34 +1,41 @@
 {
- "versionCode": 4,
- "versionName": "1.0.3",
+ "versionCode": 5,
+ "versionName": "1.1.0",
  "notes": [
-  "Saralashga AI qo‘shildi: matn mazmunini telefonning o‘zida, internetsiz tushunadi",
-  "Telegram kanallari shaxsiy xabarlardan ajratildi",
-  "“Muhimroq” va “Pastroq” tugmalari: tuzatishingizdan o‘rganadi"
+  "Not 1.0 AI: suhbatga qarab 3 xil javob tayyorlaydi, internetsiz",
+  "Telegram faylidan va javoblaringizdan o‘rganadi",
+  "Qisqaroq, Rasmiyroq va Iliqroq tugmalari",
+  "Xabarlar haqida savol bering, va’dalarni eslatadi, kunlik xulosa beradi"
  ],
  "apk": {
-  "name": "notifier-1.0.3.apk",
-  "size": 3776620,
-  "sha256": "66fd1c313572bcce32e9b153bcc9956fb0ea6bd6e901d35147c2afa15ef89bf7"
+  "name": "notifier-1.1.0.apk",
+  "size": 4017532,
+  "sha256": "8a249e412a0ba46a9eae1a696c20eb7eff83add5b1884e5c1bde5d819935f8b1"
  },
  "patches": [
   {
+   "from": "66fd1c313572bcce32e9b153bcc9956fb0ea6bd6e901d35147c2afa15ef89bf7",
+   "name": "farq-66fd1c3135-5.bin",
+   "size": 661604,
+   "sha256": "63d5bd800cd2a1d51fc696e0223b37d1d9d41ed28df3099ca13a1f2114af1f30"
+  },
+  {
    "from": "300cac0741a92cf9a6171b4daa66b8c917b148267966491aaea2895451a51381",
-   "name": "farq-300cac0741-4.bin",
-   "size": 450946,
-   "sha256": "289f92b4f7da25b9b32e490ec52e377199760891ebbf97573aef8864b21e942a"
+   "name": "farq-300cac0741-5.bin",
+   "size": 770319,
+   "sha256": "90ac0869a6f8a163748be04df45c2fe53d3e89090ef1d87f02f2e0dd5f8dd4c0"
   },
   {
    "from": "3b465b4a6b8cf4561030c4d24898de1c4f3900b66ba677396477be38e9d7dc11",
-   "name": "farq-3b465b4a6b-4.bin",
-   "size": 450754,
-   "sha256": "d369e6d217200cd40049d246e2e7bd0f6b2339cd4694af2450ff47bb12525abf"
+   "name": "farq-3b465b4a6b-5.bin",
+   "size": 773207,
+   "sha256": "030d9c325330001922753f400a2395b7169c626155057cc0af65da2efb77d2a0"
   },
   {
    "from": "d8f934d8fc86a83148a450a7e2cca5783dcc3bc103d935218e8e3f093ea071be",
-   "name": "farq-d8f934d8fc-4.bin",
-   "size": 504615,
-   "sha256": "e3bc9cfd884bdcafcfe64862797bf4073fe761c4a6f424c876da278224a0ad52"
+   "name": "farq-d8f934d8fc-5.bin",
+   "size": 778587,
+   "sha256": "551787d95f448c2613eafd275752db736f848154abec152e627e63d49bf70305"
   }
  ]
 }
